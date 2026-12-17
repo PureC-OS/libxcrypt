@@ -12,7 +12,7 @@ MOD_CFLAGS := -std=c11 -Wall -Wextra -Werror -O2 -ffreestanding \
 HOST_CC ?= gcc
 HOST_CFLAGS := -std=c11 -Wall -Wextra -O2 -Iinclude -D_GNU_SOURCE
 
-BUILD := build
+BUILD ?= build
 BIN_DIR ?= $(CURDIR)/build
 MODULE_DIR := $(BIN_DIR)/modules
 LIB := $(BUILD)/libpurecrypt.a
